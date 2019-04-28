@@ -2,3 +2,4 @@ This list is anaggregation of features that I want to implement. I you have some
 
 * (!) Add shifting points to `Tournament::getRanking()`
 * Get a player by name
+* Change the first round number to 1
