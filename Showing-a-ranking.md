@@ -22,4 +22,5 @@ $ranking = $sws->getTournament()->getRanking();
 $count = 1;
 foreach($ranking as $player) {
     echo $count . ' ' . $player->getName() . '(' . $player.->getPoints() . ')';
+    $count++;
 }
