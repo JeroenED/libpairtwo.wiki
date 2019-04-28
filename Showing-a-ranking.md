@@ -1,5 +1,3 @@
-# How to show the ranking?
-
 You can show a ranking by using the `Tournament::getRanking()` method.
 
 First, start by importing your sws-file. Using the resulting Sws-object you can navigate to the tournament and call the `Tournament::getRanking()` method.
