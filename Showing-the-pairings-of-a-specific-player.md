@@ -16,7 +16,7 @@ $magnusses = Player::getPlayersByName("Magnus Carlsen", $sws->getTournament());
 
 $magnus = $magnusses[0];
 
-foreach ($magnus->getPairings() as $game) {
+foreach ($magnus->getPairings() as $pairing) {
     $player = $pairing->getPlayer()->getName();
     if (!is_null($pairing->getOpponent())) {
         $opponent = $pairing->getOpponent()->getName();
