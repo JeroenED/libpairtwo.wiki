@@ -19,6 +19,6 @@ $pairings = $tournament->getRoundByNo($_GET['round'])->getPairings();
 foreach($pairings as $pairing) {
     $player = $pairing->getPlayer()->getName();
     $opponent = $pairing->getOpponent()->getName();
-    $color = $pairing->getColor()- >getColor()->getKey();
+    $color = $pairing->getColor()->getKey();
     echo $player . ' against ' . $opponent . ' using ' . $color;
 }
