@@ -12,9 +12,7 @@ use JeroenED\Libpairtwo\Player;
 use JeroenED\Libpairtwo\Enums\Result;
 
 $sws = Sws::readSws('Tata-Steel-2018.sws');
-
 $magnusses = Player::getPlayersByName("Magnus Carlsen", $sws->getTournament());
-
 $magnus = $magnusses[0];
 
 foreach ($magnus->getPairings() as $pairing) {
