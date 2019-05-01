@@ -9,6 +9,7 @@ require_once('vendor/autoload.php');
 
 use JeroenED\Libpairtwo\Sws;
 use JeroenED\Libpairtwo\Player;
+use JeroenED\Libpairtwo\Enums\Result;
 
 $sws = Sws::readSws('Tata-Steel-2018.sws');
 
