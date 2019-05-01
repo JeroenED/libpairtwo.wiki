@@ -21,11 +21,12 @@ foreach ($magnus->getPairings() as $pairing) {
     if (!is_null($pairing->getOpponent())) {
         $opponent = $pairing->getOpponent()->getName();
         $color = $pairing->getColor()->getKey();
-        echo $player . ' against ' . $opponent . ' using ' . $color . PHP_EOL;
-    } elseif ($pairing->getResult() == Result::bye ) {
+        echo $player . ' ' . $pairing->getResult()->getKey() . ' against ' . $opponent . ' using ' . $color . PHP_EOL;
+    } elseif ($pairing->getResult() == Result::bye) {
         echo $player . ' is bye' . PHP_EOL;
-    } elseif ($pairing->getResult() == Result::absent ) {
-       echo $player . ' is absent' . PHP_EOL;
+    } elseif ($pairing->getResult() == Result::absent) {
+        echo $player . ' is absent' . PHP_EOL;
     }
 }
+
 ```
