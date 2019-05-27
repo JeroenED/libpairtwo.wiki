@@ -7,7 +7,7 @@ You can show the pairings of a specific player by using the `Player::getPairings
 
 require_once('vendor/autoload.php');
 
-use JeroenED\Libpairtwo\Sws;
+use JeroenED\Libpairtwo\IOFactory;
 use JeroenED\Libpairtwo\Player;
 use JeroenED\Libpairtwo\Enums\Result;
 
