@@ -13,7 +13,7 @@ The `Tournament::getRanking()` method takes 1 optional boolean parameter. If `tr
 ````php
 require_once('vendor/autoload.php');
 
-Use JeroenED/Libpairtwo/Sws;
+Use JeroenED/Libpairtwo/IOFactory;
 
 $filereader = IOFactory::createReader('Pairtwo-6');
 $filereader->read('mycompetition.sws');
