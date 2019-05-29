@@ -62,7 +62,7 @@ Currently not all and enough tiebreaks are implemented. Therefore this change is
 | Player::Club                 | `Player::setClub($value)`                                       | `Player::setId('club', $value)`                  | Final          |
 | Player::ExtraPts             | `Player::setExtraPts($value)`                                   | `Player::setBinaryData('XtraPts', $value)`       | Final          |
 | Player::FideElo              | `Player::setFideElo($value)`                                    | `Player::setElo('world', $value)`                | Final          |
-| Player::FideId               | `Player::setFideId($value)`                                     | `Player::setId('world', $value)``                | Final          |
+| Player::FideId               | `Player::setFideId($value)`                                     | `Player::setId('world', $value)`                 | Final          |
 | Player::KbsbElo              | `Player::setKbsbElo($value)`                                    | `Player::setElo('home', $value)`                 | Final          |
 | Player::KbsbId               | `Player::setKbsbId($value)`                                     | `Player::setId('home', $value)`                  | Final          |
 | Player::NumberOfTies         | `Player::setNumberofTies($value)`                               | `Player::setBinaryData('NumberOfTies', $value)`  | Final          |
