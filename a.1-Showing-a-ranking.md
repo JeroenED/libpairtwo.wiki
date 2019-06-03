@@ -17,6 +17,6 @@ $filereader->read('mycompetition.sws');
 $ranking = $filereader->getTournament()->getRanking();
 $count = 1;
 foreach($ranking as $player) {
-    echo $count . ' ' . $player->getName() . '(' . $player.->getPoints() . ')';
+    echo $count . ' ' . $player->getName() . '(' . $player.->getTiebreaks()[0] . ')';
     $count++;
 }
