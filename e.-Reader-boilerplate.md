@@ -11,7 +11,7 @@ use JeroenED\Libpairtwo\Round;
 use JeroenED\Libpairtwo\Tournament;
 use JeroenED\Libpairtwo\Player;
 
-class CompetitieReader implements ReaderInterface
+class MyReader implements ReaderInterface
 {
     /** @var Tournament */
     private $Tournament;
