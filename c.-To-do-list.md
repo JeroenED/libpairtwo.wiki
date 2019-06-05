@@ -2,3 +2,4 @@ This list is anaggregation of features that I want to implement. I you have some
 
 * Change the first round number to 1
 * Rearrange enums to get logical values when invoking `__toString()`
+* Create `Tournament::RoundsToPairings()`
