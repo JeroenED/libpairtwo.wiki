@@ -22,7 +22,7 @@ foreach ($magnus->getPairings() as $pairing) {
         $opponent = $pairing->getOpponent()->getName();
         $color = $pairing->getColor()->getKey();
         echo $player . ' ' . $pairing->getResult()->getKey() . ' against ' . $opponent . ' using ' . $color . PHP_EOL;
-    } elseif ($pairing->getResult() == Result::bye) {
+    } elseif ($pairing->getResult() == Result::wonbye) {
         echo $player . ' is bye' . PHP_EOL;
     } elseif ($pairing->getResult() == Result::absent) {
         echo $player . ' is absent' . PHP_EOL;
