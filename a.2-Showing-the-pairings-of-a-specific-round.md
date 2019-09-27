@@ -13,7 +13,7 @@ require_once('vendor/autoload.php');
 use JeroenED\Libpairtwo\IOFactory;
 use JeroenED\Libpairtwo\Enums\Result;
 
-$reader = IOFactory::createReader('Pairtwo-6');
+$reader = IOFactory::createReader('Swar-4');
 $reader->read('mycompetition.sws');
 $tournament = $reader->getTournament();
 $pairings = $tournament->getRoundByNo($_GET['round'])->getPairings();
