@@ -11,7 +11,7 @@ use JeroenED\Libpairtwo\IOFactory;
 use JeroenED\Libpairtwo\Player;
 use JeroenED\Libpairtwo\Enums\Result;
 
-$filereader = IOFactory::createReader('Pairtwo-6');
+$filereader = IOFactory::createReader('Swar-4');
 $filereader->read('Tata-Steel-2018.sws');
 $magnusses = Player::getPlayersByName("Magnus Carlsen", $filereader->getTournament());
 $magnus = $magnusses[0];
