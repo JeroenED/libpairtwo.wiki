@@ -11,7 +11,7 @@ require_once('vendor/autoload.php');
 
 Use JeroenED/Libpairtwo/IOFactory;
 
-$filereader = IOFactory::createReader('swar-4');
+$filereader = IOFactory::createReader('Swar-4');
 $filereader->read('mycompetition.sws');
 
 $ranking = $filereader->getTournament()->getRanking();
