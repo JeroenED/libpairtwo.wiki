@@ -5,7 +5,7 @@ The roadmap does not contain dates because the time needed for a certain feature
 ## 2.0 Release (Next)
 * ~~`Game::Board` to get the board where the game is held~~
 * Implementation of categories
-* Removal of getter and setter methods.
+* Removal of getter and setter methods. (Currently beta)
 * Correct performance rating
 
 ## 2.x Future Releases
