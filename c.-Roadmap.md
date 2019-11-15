@@ -11,7 +11,7 @@ The roadmap does not contain dates because the time needed for a certain feature
 ## 2.x Future Releases
 * Creation of unit tests
 * Implement PHPdoc again for docs generation
-* Enable translations
+* Add translations strings for easy translation
 
 ## Distant future releases
 * Own calculation of Keizer scoring
