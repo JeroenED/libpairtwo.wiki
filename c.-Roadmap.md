@@ -7,10 +7,10 @@ The roadmap does not contain dates or timelines because the time needed for a ce
 * Implementation of categories
 * Removal of getter and setter methods. **(Currently beta)**
 * Correct performance rating (GH-5)
+* ~~Implement PHPdoc again for docs generation~~
 
 ## 2.x Future Releases
 * Creation of unit tests
-* Implement PHPdoc again for docs generation
 * Add translations strings for easy translation
 
 ## Distant future releases
